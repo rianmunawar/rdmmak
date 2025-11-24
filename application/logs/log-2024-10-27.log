@@ -1,0 +1,1 @@
+ERROR - 2024-10-27 00:18:30 --> Query error: Duplicate entry '2021-1-80-2021100000000000006-8-k' for key 'e_komponennilai.tahunajaran_id' - Invalid query: ALTER TABLE e_komponennilai ADD UNIQUE KEY tahunajaran_id (tahunajaran_id,semester_id,mapel_id,kelas_id,jenisnilai_id,komponennilai_nama);
